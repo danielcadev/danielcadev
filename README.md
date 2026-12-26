@@ -1,47 +1,29 @@
-# Daniel Castrillon
+# Daniel Javier Castrillon Pertuz
 
-**AI & Security Engineer focused on agentic systems, Rust tooling, and Linux**
+Software Engineering undergraduate (Politecnico Grancolombiano, 4.65/5.00 GPA) and independent scientific computing researcher.
 
-[Portfolio](https://danielcadev.github.io) · [Email](mailto:daniel.ca.pe207@gmail.com) · [UseSecure](https://github.com/usesecure) · Madrid, Colombia
+[Research Portfolio](https://danielcadev.github.io/research/) · [Website](https://danielcadev.github.io) · [Email](mailto:daniel.ca.pe207@gmail.com) · Madrid, Colombia
 
-I build developer tools and production systems where reliability and security matter. My work spans agentic AI systems, Rust and TypeScript, Linux applications, static analysis, authentication and authorization, data platforms, and cloud delivery.
+My work focuses on reproducible scientific data analysis, out-of-distribution generalization in machine learning for physical sciences, and GPU/systems software for scientific workflows. Every study below uses pre-registered protocols, positive controls, null tests, and SHA-256 verified artifacts.
 
-I use coding agents within a disciplined engineering workflow: scoped tasks, deterministic controls, automated checks, security review, reproducible evals, and human validation.
+## Selected Scientific Studies
 
-## Highlights
+| Project | Domain | Summary | Repository |
+| --- | --- | --- | --- |
+| **Four-Domain Scientific OOD Audit** | AI for Science | Unified empirical audit of ML generalization and split-conformal uncertainty across superconductors (`SuperCon`), molecular physical chemistry (`MoleculeNet`), single-cell genomics (`PBMC`), and space weather (`GOES`), isolating four distinct domain-shift failure modes. | [Repository](https://github.com/danielcadev/four-domain-scientific-ood-paper) |
+| **Lost Light** | Observational Astrophysics | Pre-1957 photographic plate transient audit on Hamburg 0.8 m Schmidt plates in APPLAUSE DR4 (879,572 extracted sources; 90-deg perpendicular re-scan falsification of 36.7% of unmatched candidates; optical coma control calibration; RNAAS submission package). | [Repository](https://github.com/danielcadev/lost-light) |
+| **CERN LHC Electroweak & Higgs Audits** | Particle Physics | Independent CMS Open Data audits: Z0 resonance and Collins–Soper forward-backward asymmetry (`A_FB`) with 100,000 charge permutations, plus Higgs four-lepton (`H -> ZZ* -> 4l`) profile-likelihood significance with look-elsewhere correction. | [Electroweak](https://github.com/danielcadev/cern-lhc-electroweak-en) · [Higgs 4l](https://github.com/danielcadev/cern-higgs-4lepton-audit) |
+| **SuperCon Tc Phase 2** | Materials Science | Leave-chemical-family-out generalization and conformal uncertainty audit on 21,263 superconductor records (demonstrating 5.09 K random MAE vs 24.27 K family-holdout MAE and 90% conformal collapse to 51.1% overall / 11.0% on Cu–O). | [Repository](https://github.com/danielcadev/supercon-tc-deep) |
+| **LIGO Sub-Threshold GW Audit** | Gravitational Physics | Reproducible H1/L1 matched-filter, unphysical time-slide false-alarm rate, and 600-injection efficiency audit on GWOSC strain data (5/5 catalogued GWTC mergers recovered; 0 false sub-threshold claims). | [Repository](https://github.com/danielcadev/gw-ligo-subthreshold-audit) |
+| **IntCal20 Archaeological Radiocarbon Audit** | Computational Archaeology | From-scratch Bayesian IntCal20 radiocarbon calibration on 2,608 AIDA determinations quantifying Hallstatt plateau interval inflation (1.74x width, 54.25% multimodal posteriors). | [Repository](https://github.com/danielcadev/archaeology-radiocarbon-audit) |
 
-- Built [SecureFlow](https://github.com/danielcadev/secureflow), a local-first evidence platform that connects deterministic analysis, contextual security review, reproducible benchmarks, a versioned knowledge base, and offline API-inventory research. Human validation remains authoritative; the project does not claim autonomous vulnerability validation or human replacement.
-- Built and published Secure Engine, a local-first Rust security analyzer for JavaScript and TypeScript that follows untrusted data across files and helpers, then emits reproducible source-to-sink evidence through CLI, desktop UI, JSON, and SARIF.
-- Modernized a production travel platform while preserving indexed routes, content, metadata, and search visibility, then automated quotation and customer follow-up workflows that were previously manual.
-- Discovered and responsibly disclosed [GHSA-hc5h-gqhc-4h79](https://github.com/triggerdotdev/trigger.dev/security/advisories/GHSA-hc5h-gqhc-4h79), a Moderate integration CSRF vulnerability in Trigger.dev's Slack OAuth flow; credited as the reporter and fixed in version 4.5.12.
-- Reported a security issue to RustDesk through coordinated private disclosure; the maintainers acknowledged the report and [merged the related fix](https://github.com/rustdesk/rustdesk/pull/15693).
-- Delivered an invited technical talk at the Max Planck Institute for Security and Privacy on structural security risks in AI-assisted software systems.
+## Open-Source & Engineering Contributions
 
-## Selected Work
+- **Vesuvius Challenge / ScrollFiesta:** Merged 3D mesh reconstruction fix ([PR #29](https://github.com/Hob3rMallow/scrollfiesta_public/pull/29)) removing a coincident-triangle defect while preserving 5,139 original oriented faces.
+- **GPU Shader Engineering:** Merged SPIR-V shader refactor reducing duplicated byte-write call sites from 147 to 3, validated across AMD and NVIDIA hardware.
+- **Production Engineering:** Built production data pipelines, multimodal extraction workflows, and B2B platforms at Mitiquete SAS and TripEuropa.
 
-| Project | Work and outcome | Evidence |
-| --- | --- | --- |
-| SecureFlow | Local-first Rust platform combining deterministic scanning, human-reviewed evidence, advisory provenance, benchmark contracts, and offline Next.js/API inventory. v0.2.0 adds sealed Web scopes and synthetic API-risk corpus generation without network scanning. | [Repository](https://github.com/danielcadev/secureflow) · [v0.2.0](https://github.com/danielcadev/secureflow/releases/tag/v0.2.0) |
-| UseSecure | Local-first Rust analysis, signed releases, performance engineering, and reproducible benchmark infrastructure | [Engine v0.1.10-rc2](https://github.com/usesecure/secure-engine/releases/tag/v0.1.10-rc2) · [Bench](https://github.com/usesecure/secure-bench) |
-| Production platforms | Modernized customer-facing and operational systems across discovery, quotations, booking, publishing, authentication, PostgreSQL, and AWS-backed media | [Mitiquete](https://mitiqueteonline.com) · [Conociendo Colombia](https://conociendocolombia.com) · [TripEuropa](https://tripeuropa.eu) |
-| Open source | Small, reviewable fixes across Rust and Linux tooling, CLI behavior, desktop integration, CI, dependencies, and regression coverage | [Contribution activity](https://github.com/search?q=is%3Apr+author%3Adanielcadev&type=pullrequests) |
-| CMS Nova | Reusable headless CMS foundation with schema-driven content, hybrid persistence, template tooling, and role-based administration | [Repository](https://github.com/danielcadev/cms-nova-template) |
+## Technical Stack
 
-## Engineering Focus
-
-- **AI systems:** agent orchestration, task scoping, evals, guardrails, human-in-the-loop validation, AI-assisted delivery
-- **Languages:** Rust, TypeScript, JavaScript, Python, SQL, shell
-- **Platforms:** Linux, Next.js, React, Node.js, PostgreSQL, Prisma, Docker, GitHub Actions, Nix, AWS, Vercel, Hetzner
-- **Security:** authentication, authorization, tenant isolation, secrets, storage, webhooks, static analysis, and coordinated disclosure
-
-## Background
-
-I lead software architecture and AI-assisted engineering at Mitiquete SAS while contributing to open-source tooling and developing public security tooling and evaluation infrastructure.
-
-Spanish is my native language, and I work professionally in English.
-
-## Contact
-
-- [danielcadev.github.io](https://danielcadev.github.io)
-- [daniel.ca.pe207@gmail.com](mailto:daniel.ca.pe207@gmail.com)
-- [github.com/danielcadev](https://github.com/danielcadev)
+- **Scientific Computing:** Python, NumPy, SciPy, Astropy, scikit-learn, PyTorch/ROCm, ADQL/TAP, FITS/ROOT/HDF5
+- **Systems & Languages:** Rust, C/C++, TypeScript, Linux, Docker, Git, Vulkan/SPIR-V
