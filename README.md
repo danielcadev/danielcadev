@@ -1,29 +1,16 @@
 # Daniel Javier Castrillon Pertuz
 
-Software Engineering undergraduate (Politecnico Grancolombiano, 4.65/5.00 GPA) and independent scientific computing researcher.
+I build software for scientific data analysis and lead engineering at Mitiquete in Colombia. I study Software Engineering at Politécnico Grancolombiano.
 
-[Research Portfolio](https://danielcadev.github.io/research/) · [Website](https://danielcadev.github.io) · [Email](mailto:daniel.ca.pe207@gmail.com) · Madrid, Colombia
+[Portfolio](https://danielcadev.github.io/) · [Research archive](https://danielcadev.github.io/research/) · [Email](mailto:daniel.ca.pe207@gmail.com)
 
-My work focuses on reproducible scientific data analysis, out-of-distribution generalization in machine learning for physical sciences, and GPU/systems software for scientific workflows. Every study below uses pre-registered protocols, positive controls, null tests, and SHA-256 verified artifacts.
+## Selected research
 
-## Selected Scientific Studies
+- [Lost Light](https://github.com/danielcadev/lost-light) · I compared perpendicular scans of four photographic plates from 1956. Of 319 detections without a modern catalog match, 117 disappeared on a second scan despite adequate sensitivity.
+- [The Maya Sky](https://danielcadev.github.io/the-maya-sky/) · Only 8 of 1,655 lunar months distinguish five proposed ways to restart the Dresden Codex eclipse table. [Code](https://github.com/danielcadev/the-maya-sky) · [DOI 10.5281/zenodo.25733512](https://doi.org/10.5281/zenodo.25733512)
+- [LIGO matched filtering](https://github.com/danielcadev/gw-ligo-subthreshold-audit) · I recovered five known events in Hanford and Livingston data. None of the 34 blind coincidences passed the false-alarm threshold.
+- [CERN electroweak analysis](https://github.com/danielcadev/cern-lhc-electroweak-en) · I measured how the raw forward–backward asymmetry changes across the Z resonance in 8.88 million opposite-sign muon pairs from CMS Open Data.
 
-| Project | Domain | Summary | Repository |
-| --- | --- | --- | --- |
-| **Four-Domain Scientific OOD Audit** | AI for Science | Unified empirical audit of ML generalization and split-conformal uncertainty across superconductors (`SuperCon`), molecular physical chemistry (`MoleculeNet`), single-cell genomics (`PBMC`), and space weather (`GOES`), isolating four distinct domain-shift failure modes. | [Repository](https://github.com/danielcadev/four-domain-scientific-ood-paper) |
-| **Lost Light** | Observational Astrophysics | Pre-1957 photographic plate transient audit on Hamburg 0.8 m Schmidt plates in APPLAUSE DR4 (879,572 extracted sources; 90-deg perpendicular re-scan falsification of 36.7% of unmatched candidates; optical coma control calibration; RNAAS submission package). | [Repository](https://github.com/danielcadev/lost-light) |
-| **CERN LHC Electroweak & Higgs Audits** | Particle Physics | Independent CMS Open Data audits: Z0 resonance and Collins–Soper forward-backward asymmetry (`A_FB`) with 100,000 charge permutations, plus Higgs four-lepton (`H -> ZZ* -> 4l`) profile-likelihood significance with look-elsewhere correction. | [Electroweak](https://github.com/danielcadev/cern-lhc-electroweak-en) · [Higgs 4l](https://github.com/danielcadev/cern-higgs-4lepton-audit) |
-| **SuperCon Tc Phase 2** | Materials Science | Leave-chemical-family-out generalization and conformal uncertainty audit on 21,263 superconductor records (demonstrating 5.09 K random MAE vs 24.27 K family-holdout MAE and 90% conformal collapse to 51.1% overall / 11.0% on Cu–O). | [Repository](https://github.com/danielcadev/supercon-tc-deep) |
-| **LIGO Sub-Threshold GW Audit** | Gravitational Physics | Reproducible H1/L1 matched-filter, unphysical time-slide false-alarm rate, and 600-injection efficiency audit on GWOSC strain data (5/5 catalogued GWTC mergers recovered; 0 false sub-threshold claims). | [Repository](https://github.com/danielcadev/gw-ligo-subthreshold-audit) |
-| **IntCal20 Archaeological Radiocarbon Audit** | Computational Archaeology | From-scratch Bayesian IntCal20 radiocarbon calibration on 2,608 AIDA determinations quantifying Hallstatt plateau interval inflation (1.74x width, 54.25% multimodal posteriors). | [Repository](https://github.com/danielcadev/archaeology-radiocarbon-audit) |
+## Open source
 
-## Open-Source & Engineering Contributions
-
-- **Vesuvius Challenge / ScrollFiesta:** Merged 3D mesh reconstruction fix ([PR #29](https://github.com/Hob3rMallow/scrollfiesta_public/pull/29)) removing a coincident-triangle defect while preserving 5,139 original oriented faces.
-- **GPU Shader Engineering:** Merged SPIR-V shader refactor reducing duplicated byte-write call sites from 147 to 3, validated across AMD and NVIDIA hardware.
-- **Production Engineering:** Built production data pipelines, multimodal extraction workflows, and B2B platforms at Mitiquete SAS and TripEuropa.
-
-## Technical Stack
-
-- **Scientific Computing:** Python, NumPy, SciPy, Astropy, scikit-learn, PyTorch/ROCm, ADQL/TAP, FITS/ROOT/HDF5
-- **Systems & Languages:** Rust, C/C++, TypeScript, Linux, Docker, Git, Vulkan/SPIR-V
+20 pull requests merged across 9 external repositories. Selected contributions include [GPU shader generation in AnyPS5](https://github.com/boykopovar/AnyPS5/pull/11711), [mesh geometry in ScrollFiesta](https://github.com/Hob3rMallow/scrollfiesta_public/pull/29), [worktree handling in Gitoxide](https://github.com/GitoxideLabs/gitoxide/pull/2841) and [text serialization in Nushell](https://github.com/nushell/nushell/pull/18735).
