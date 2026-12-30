@@ -6,10 +6,10 @@ I build software for scientific data analysis and lead engineering at Mitiquete 
 
 ## Selected research
 
+- [GW Matched-Filter Engine v2](https://github.com/danielcadev/gw-matched-filter-engine) · My C++ and HIP search processed 24 hours of GWOSC O4a data in 259.01 seconds on one AMD GPU. [DOI 10.5281/zenodo.25794931](https://doi.org/10.5281/zenodo.25794931)
 - [Lost Light](https://github.com/danielcadev/lost-light) · I compared perpendicular scans of four photographic plates from 1956. Of 319 detections without a modern catalog match, 117 disappeared on a second scan despite adequate sensitivity.
 - [The Maya Sky](https://danielcadev.github.io/the-maya-sky/) · Only 8 of 1,655 lunar months distinguish five proposed ways to restart the Dresden Codex eclipse table. [Code](https://github.com/danielcadev/the-maya-sky) · [DOI 10.5281/zenodo.25733512](https://doi.org/10.5281/zenodo.25733512)
-- [LIGO matched filtering](https://github.com/danielcadev/gw-ligo-subthreshold-audit) · I recovered five known events in Hanford and Livingston data. None of the 34 blind coincidences passed the false-alarm threshold.
-- [CERN electroweak analysis](https://github.com/danielcadev/cern-lhc-electroweak-en) · I measured how the raw forward–backward asymmetry changes across the Z resonance in 8.88 million opposite-sign muon pairs from CMS Open Data.
+- [Papyrus Atlas](https://github.com/danielcadev/papyrus-atlas) · I reconstructed gaps in 3D papyrus surfaces. On the Paris4 test graph, all 27 recovered faces matched the reference labels.
 
 ## Open source
 
